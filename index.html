@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For the One I Love Most ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Canvas for Floating Hearts -->
+    <canvas id="hearts-canvas"></canvas>
+    
+    <!-- Sparkles Container -->
+    <div id="sparkles-container"></div>
+
+    <!-- Landing Page -->
+    <section id="landing" class="landing">
+        <div class="landing-content">
+            <h1 class="main-title">For the One I Love Most ❤️</h1>
+            <p class="subtitle">A journey through our beautiful story</p>
+            <button id="start-story-btn" class="start-btn">
+                <span>Start Our Story</span>
+                <div class="btn-sparkles"></div>
+            </button>
+        </div>
+        <div class="floating-hearts"></div>
+    </section>
+
+    <!-- Progress Navigation -->
+    <nav id="progress-nav" class="progress-nav hidden">
+        <div class="progress-container">
+            <div class="progress-bar">
+                <div id="progress-fill" class="progress-fill"></div>
+            </div>
+            <div class="progress-text">
+                <span id="current-step">1</span> of <span id="total-steps">7</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Timeline Container -->
+    <main id="timeline-container" class="timeline-container hidden">
+        
+        <!-- Milestone 1: The Day We First Met -->
+        <section id="milestone-1" class="milestone active" data-step="1">
+            <div class="milestone-content">
+                <div class="milestone-icon">💕</div>
+                <h2 class="milestone-title">The Day We First Met</h2>
+                <p class="milestone-date">A Day That Changed Everything</p>
+                <p class="milestone-description">The moment our eyes met, I knew something magical was beginning and my heart never knew it had found its home.</p>
+                <button class="next-btn" data-next="2">Continue Our Story</button>
+            </div>
+        </section>
+
+        <!-- Milestone 2: Our First Date -->
+        <section id="milestone-2" class="milestone" data-step="2">
+            <div class="milestone-content">
+                <div class="milestone-icon">🌹</div>
+                <h2 class="milestone-title">Our First Date</h2>
+                <p class="milestone-date">A Perfect Evening</p>
+                <p class="milestone-description">I don't know when we had our first date. I think we had our first date in Kochi when I came to see you from Kollam at first</p>
+                <button class="next-btn" data-next="3">Continue Our Story</button>
+            </div>
+        </section>
+
+        <!-- Milestone 3: My Favorite Memory -->
+        <section id="milestone-3" class="milestone" data-step="3">
+            <div class="milestone-content">
+                <div class="milestone-icon">💃</div>
+                <h2 class="milestone-title">My Favorite Memory</h2>
+                <p class="milestone-date">A Moment of Pure Joy</p>
+                <p class="milestone-description">My favourite memory will always be our first meeting in SRM. The best evergreen memory I had, have and will ever have maaluuu.</p>
+                <button class="next-btn" data-next="4">Continue Our Story</button>
+            </div>
+        </section>
+
+        <!-- Milestone 4: Little Things I Love About You -->
+        <section id="milestone-4" class="milestone" data-step="4">
+            <div class="milestone-content">
+                <div class="milestone-icon">✨</div>
+                <h2 class="milestone-title">Little Things I Love About You</h2>
+                <p class="milestone-date">Every Beautiful Detail</p>
+                <p class="milestone-description">The way you smile, the way you speak,the way you get angry on me, the way you make me smile, I love each and every details in you</p>
+                <button class="next-btn" data-next="5">Continue Our Story</button>
+            </div>
+        </section>
+
+        <!-- Milestone 5: Our Inside Jokes -->
+        <section id="milestone-5" class="milestone" data-step="5">
+            <div class="milestone-content">
+                <div class="milestone-icon">😄</div>
+                <h2 class="milestone-title">Our Inside Jokes</h2>
+                <p class="milestone-date">Our Secret Language</p>
+                <p class="milestone-description">I remeber when was the first time we laughed a lot, it was when we heard about "Minnale song" you send me as a reel.</p>
+                <button class="next-btn" data-next="6">Continue Our Story</button>
+            </div>
+        </section>
+
+        <!-- Milestone 6: A Secret Message -->
+        <section id="milestone-6" class="milestone" data-step="6">
+            <div class="milestone-content">
+                <div class="milestone-icon">🔐</div>
+                <h2 class="milestone-title">A Secret Message</h2>
+                <p class="milestone-date">Hidden in Code</p>
+                <p class="milestone-description">Click to decode the secret message I've hidden just for you...</p>
+                <div class="secret-message-container">
+                    <div id="encoded-message" class="encoded-message">WW91IG1ha2UgbXkgd29ybGQgY29tcGxldGU=</div>
+                    <button id="decode-btn" class="decode-btn">Decode My Secret ❤️</button>
+                    <div id="decoded-message" class="decoded-message hidden">
+                        <p class="decoded-text">You make my world complete my dear</p>
+                    </div>
+                </div>
+                <button class="next-btn hidden" data-next="7" id="secret-next">Continue Our Story</button>
+            </div>
+        </section>
+
+        <!-- Milestone 7: Our Photo Gallery -->
+<!-- Milestone 7: Our Photo Gallery -->
+<section id="milestone-7" class="milestone" data-step="7">
+    <div class="milestone-content">
+        <div class="milestone-icon">📸</div>
+        <h2 class="milestone-title">Our Photo Gallery</h2>
+        <p class="milestone-date">Captured Memories</p>
+        <p class="milestone-description">Every picture tells a story, but our story is written in the way you look at me in each one.</p>
+        <div class="photo-gallery">
+            <div class="photo-item">
+                <img src="SRM.jpg" alt="Beautiful romantic moment" loading="lazy">
+            </div>
+            <div class="photo-item">
+                <img src="SRM1.jpg" alt="Tender couple moment" loading="lazy">
+            </div>
+            <div class="photo-item">
+                <img src="Coimbatore.jpg" alt="Restaurant" loading="lazy">
+            </div>
+            <div class="photo-item">
+                <img src="Amritapuri.jpg" alt="Love in car" loading="lazy">
+            </div>
+            <div class="photo-item">
+                <img src="beach.jpg" alt="Love on the beach" loading="lazy">
+            </div>
+        </div>
+        <button class="next-btn" data-next="final">Reach Our Final Moment</button>
+    </div>
+</section>
+
+
+    </main>
+
+    <!-- Final Revelation Page -->
+    <section id="final-page" class="final-page hidden">
+        <div class="final-content">
+            <h1 class="final-title">This is just a glimpse of what my heart holds for you.</h1>
+            <p class="final-subtitle">I love you — today, tomorrow, forever.</p>
+            <button id="reveal-surprise-btn" class="reveal-btn">
+                <span>Click to Reveal a Surprise</span>
+                <div class="btn-glow"></div>
+            </button>
+            
+            <!-- Hidden Surprise -->
+            <div id="surprise-content" class="surprise-content hidden">
+                <div class="poem-container">
+                    <div id="typewriter-poem" class="typewriter-poem"></div>
+                </div>
+                <button id="restart-journey-btn" class="restart-btn">Experience Our Story Again</button>
+            </div>
+        </div>
+        
+        <!-- Fireworks Container -->
+        <div id="fireworks-container" class="fireworks-container"></div>
+    </section>
+
+    <!-- Music Toggle -->
+    <button id="music-toggle" class="music-toggle" title="Toggle background music">
+        <span class="music-icon">🎵</span>
+    </button>
+
+    <!-- Audio Element -->
+ <!-- Audio Element -->
+<audio id="background-music" loop>
+  <source src="Ishqhe.m4a" type="audio/mp4">
+</audio>
+
+    <script src="app.js"></script>
+</body>
+</html>
